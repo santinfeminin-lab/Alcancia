@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 0.7px;
+}
+
+header {
+    padding: 60px;
+    background-color: #2ECC71;
+    font-size: 2em;
+    text-align: center;
+    font-weight: bold;
+}
+
+main {
+    display: flex;
+    margin: 20px;
+}
+
+img {
+    height: 60px;
+    width: auto;
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+#containerIMG {
+    margin-top: 50px;
+    justify-items: center;
+    margin-left: 350px;
+}
+
+#containerTotal {
+    margin-top: 30px;
+    margin-left: 100px;
+    font-size: 18px;
+}
+
+.sec {
+    margin-top: 30px;
+}
+
+#entra,
+#sale {
+    padding: 15px 30px;
+    margin-left: 30px;
+    margin-top: 60px;
+    font-size: 1em;
+    font-weight: bold;
+    border-radius: 7px;
+}
+
+#primerCantidad {
+    border: 1px solid black;
+    padding: 30px 30%;
+    border-radius: 7px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#sale:hover {
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+#entra:hover {
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+#M{
+    background-color: aquamarine;
+    padding: 15px 80px;
+    margin-top: 70px;
+    text-align: center;
+}
